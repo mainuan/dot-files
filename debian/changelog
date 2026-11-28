@@ -1,3 +1,16 @@
+mainuan-desktop-defaults (2026.11.28) resolute; urgency=medium
+
+  * GRUB: renderiza o wordmark Mainuan em Barlow Bold como PNG com bordas
+    suavizadas, evitando o serrilhado da fonte PFF2 monocromática.
+  * GRUB: utiliza DejaVu Sans, DejaVu Sans Bold e DejaVu Sans Mono no menu,
+    na contagem regressiva e no console, com espessura e legibilidade melhores.
+  * GRUB: amplia a validação de fontes PFF2 para aceitar corretamente
+    os glifos árabes unidos gerados pelo grub-mkfont.
+  * Empacotamento: atualiza dependências, licenças, testes e CI para o
+    conjunto revisado de fontes e o novo wordmark gráfico.
+
+ -- Daigo <openwebosbr@gmail.com>  Sat, 28 Nov 2026 15:13:00 -0300
+
 mainuan-desktop-defaults (2026.11.27) resolute; urgency=medium
 
   * GRUB: valida CRC, sequência e integridade dos blocos PNG, inclusive
