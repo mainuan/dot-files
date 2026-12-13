@@ -19,7 +19,7 @@ EXTERNAL_PROVIDERS = {
     "com.mike.desktop": "mainuan-desktop-defaults (incluído neste repositório)",
     "org.kde.plasma.powershowdesktop": "mainuan-desktop-defaults (incluído neste repositório)",
     "local.laetum.controlcenter": "painel-de-controle (>= 1.1.1)",
-    "Chaac.Complete.Weather": "KDE Store (instalado pelo processo de composição da ISO)",
+    "Chaac.Complete.Weather": "mainuan-plasma-themes",
 }
 BUNDLED = {
     "ChatAI-Plasmoid",

@@ -62,9 +62,10 @@ logotipo oficial: fundo grafite (`#121a1e` → `#0a0f12`), destaque ciano
   de sistema, contagem regressiva traduzida pelo próprio GRUB e dicas de
   teclado só com símbolos. O tema é copiado para `/boot/grub/themes/mainuan`.
   [`/etc/default/grub.d/60-mainuan-theme.cfg`](rootfs/etc/default/grub.d/60-mainuan-theme.cfg)
-  mostra o menu por 3 segundos, prefere 1920x1080 e procura outros sistemas,
-  mas só enquanto o tema estiver instalado. Sem modo gráfico, vale o menu em
-  texto do GRUB.
+  prefere 1920x1080 e procura outros sistemas, mas só enquanto o tema estiver
+  instalado. O menu segue o padrão do Ubuntu: oculto com só o Mainuan no disco
+  (Esc ou Shift o abre) e por 10 segundos quando há outro sistema. Sem modo
+  gráfico, vale o menu em texto do GRUB.
 - **Plymouth** (`mainuan-desktop-defaults`): tema two-step com o logotipo e
   o anel (48 quadros), caixa de senha de disco abaixo do logotipo e tema texto
   `mainuan-text`. A última imagem fica na tela até o login aparecer
@@ -115,9 +116,8 @@ usuário.
 
 O leiaute também referencia o **Laetum Control Center** (`local.laetum.controlcenter`),
 fornecido por `painel-de-controle` (recomendado por este pacote), e o **Chaac Complete
-Weather** (`Chaac.Complete.Weather`), um widget externo do KDE Store que deve estar
-presente na imagem final. Esses dois componentes não são distribuídos por este
-repositório. O verificador `tools/check-plasma-layout.py` mantém o inventário dos
+Weather** (`Chaac.Complete.Weather`), fornecido por `mainuan-plasma-themes`.
+Esses dois componentes não são distribuídos por este repositório. O verificador `tools/check-plasma-layout.py` mantém o inventário dos
 widgets externos e valida os três widgets empacotados aqui.
 
 O conteúdo de `/etc/skel` é copiado para a pasta pessoal **só quando uma conta

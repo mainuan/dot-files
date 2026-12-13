@@ -8,7 +8,8 @@ mainuan-desktop-defaults (2026.12.13) resolute; urgency=medium
     documentos pode ser religada em Configurações > Pesquisa.
   * Painel: tira da bandeja o widget de clima do KDE, que duplicava o
     Chaac Weather, e as entradas do Kup e do KClock, que saem da ISO.
-  * CI: verifica o quick boot no lugar do menu fixo de 3 segundos.
+  * CI: verifica o quick boot no lugar do menu fixo de 3 segundos, os padrões
+    do Ubuntu de que ele depende e a configuração do Baloo.
 
  -- ruscher <rruscher@gmail.com>  Sun, 13 Dec 2026 21:00:00 -0300
 
