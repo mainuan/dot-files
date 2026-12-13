@@ -1,0 +1,5 @@
+# Busca por nome de arquivo no Dolphin e no KRunner, sem ler o conteúdo dos
+# documentos: indexar o conteúdo de toda a pasta pessoal pesa em disco e CPU
+# no primeiro login. Configurações > Pesquisa de arquivos religa por usuário.
+[General]
+only basic indexing=true

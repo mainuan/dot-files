@@ -1,3 +1,17 @@
+mainuan-desktop-defaults (2026.12.13) resolute; urgency=medium
+
+  * GRUB: segue o padrão do Ubuntu (quick boot). Com só o Mainuan no disco,
+    o menu fica oculto e o sistema inicia direto (Esc ou Shift abre o menu);
+    com outro sistema detectado, o menu aparece por 10 segundos.
+  * Baloo: indexa só os nomes dos arquivos (/etc/xdg/baloofilerc). A busca
+    por nome no Dolphin e no KRunner continua; a busca no conteúdo dos
+    documentos pode ser religada em Configurações > Pesquisa.
+  * Painel: tira da bandeja o widget de clima do KDE, que duplicava o
+    Chaac Weather, e as entradas do Kup e do KClock, que saem da ISO.
+  * CI: verifica o quick boot no lugar do menu fixo de 3 segundos.
+
+ -- ruscher <rruscher@gmail.com>  Sun, 13 Dec 2026 21:00:00 -0300
+
 mainuan-desktop-defaults (2026.11.28) resolute; urgency=medium
 
   * GRUB: renderiza o wordmark Mainuan em Barlow Bold como PNG com bordas

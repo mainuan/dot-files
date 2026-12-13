@@ -20,7 +20,7 @@ jobs:
   package:
     permissions:
       contents: write # only the release job uses it, and only for v* tags
-    uses: mainuan/.github/.github/workflows/debian-package.yml@main
+    uses: mainuan/.github/.github/workflows/debian-package.yml@f4f923a038759794013177afc4b7c6b83de78f68 # main
     with:
       package: mainuan-desktop-defaults
       release-title: Mainuan Desktop Defaults
@@ -263,7 +263,9 @@ jobs:
             sh -n /etc/default/grub.d/60-mainuan-theme.cfg
             ( . /etc/default/grub.d/60-mainuan-theme.cfg
               test "$GRUB_THEME" = /boot/grub/themes/mainuan/theme.txt
-              test "$GRUB_TIMEOUT_STYLE" = menu )
+              test "$GRUB_DISABLE_OS_PROBER" = false
+              # The menu stays Ubuntu's quick_boot one (hidden unless another OS is found).
+              test -z "${GRUB_TIMEOUT_STYLE:-}" && test -z "${GRUB_TIMEOUT:-}" )
             # Plasma splash: a LookAndFeel KPackage with a splash.
             kpackagetool6 --global --type Plasma/LookAndFeel --list | grep -qwF org.mainuan.desktop
             test -s /usr/share/plasma/look-and-feel/org.mainuan.desktop/contents/splash/Splash.qml
