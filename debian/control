@@ -32,7 +32,7 @@ Recommends: mainuan-icon-themes,
             mainuan-wallpapers,
             mainuan-grub-theme,
             mainuan-plasma-splash,
-            painel-de-controle (>= 1.1.1),
+            mainuan-painel-de-controle,
             plasma-workspace,
 Description: configuração padrão da área de trabalho Plasma do Mainuan
  Configuração inicial do KDE Plasma para as contas criadas no Mainuan Linux:
