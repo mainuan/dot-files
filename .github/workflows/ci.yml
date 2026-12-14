@@ -20,7 +20,7 @@ jobs:
   package:
     permissions:
       contents: write # only the release job uses it, and only for v* tags
-    uses: mainuan/.github/.github/workflows/debian-package.yml@main
+    uses: mainuan/.github/.github/workflows/debian-package.yml@f4f923a038759794013177afc4b7c6b83de78f68 # main
     with:
       package: mainuan-desktop-defaults
       release-title: Mainuan Desktop Defaults
@@ -180,6 +180,7 @@ jobs:
         # System default global theme (Kubuntu's comes after /etc/xdg).
         grep -qx 'LookAndFeelPackage=org.mainuan.desktop' /etc/xdg/kdeglobals
         test "$(XDG_CONFIG_DIRS=/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings kreadconfig6 --file kdeglobals --group KDE --key LookAndFeelPackage)" = org.mainuan.desktop
+        test "$(XDG_CONFIG_DIRS=/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings kreadconfig6 --file baloofilerc --group General --key 'only basic indexing')" = true
         # Real files: the initramfs hook does not follow links out of the theme.
         if find /usr/share/plymouth/themes/mainuan -type l | grep .; then exit 1; fi
         update-alternatives --query text.plymouth | grep -qx 'Value: /usr/share/plymouth/themes/mainuan-text/mainuan-text.plymouth'
@@ -244,7 +245,7 @@ jobs:
           splash="$(echo "$PWD"/dist/mainuan-plasma-splash_*.deb)"
           apt=(apt-get --yes --no-install-recommends)
           apt-get update
-          "${apt[@]}" install grub-common plasma-workspace kpackagetool6 python3 python3-pil
+          "${apt[@]}" install grub-common grub2-common plasma-workspace kpackagetool6 python3 python3-pil
           T=/usr/share/grub/themes/mainuan
 
           check() {
@@ -263,7 +264,12 @@ jobs:
             sh -n /etc/default/grub.d/60-mainuan-theme.cfg
             ( . /etc/default/grub.d/60-mainuan-theme.cfg
               test "$GRUB_THEME" = /boot/grub/themes/mainuan/theme.txt
-              test "$GRUB_TIMEOUT_STYLE" = menu )
+              test "$GRUB_DISABLE_OS_PROBER" = false
+              # The menu stays Ubuntu's quick_boot one (hidden unless another OS is found).
+              test -z "${GRUB_TIMEOUT_STYLE:-}" && test -z "${GRUB_TIMEOUT:-}" )
+            grep -qx 'GRUB_TIMEOUT_STYLE=hidden' /usr/share/grub/default/grub
+            grep -qx 'GRUB_TIMEOUT=0' /usr/share/grub/default/grub
+            grep -q 'set timeout_style=menu' /etc/grub.d/30_os-prober
             # Plasma splash: a LookAndFeel KPackage with a splash.
             kpackagetool6 --global --type Plasma/LookAndFeel --list | grep -qwF org.mainuan.desktop
             test -s /usr/share/plasma/look-and-feel/org.mainuan.desktop/contents/splash/Splash.qml

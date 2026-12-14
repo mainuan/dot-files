@@ -102,9 +102,10 @@ Description: tema do GRUB do Mainuan
  sem modo gráfico, o GRUB usa o menu em texto de sempre.
  .
  O tema é copiado para /boot/grub/themes/mainuan, que o GRUB lê mesmo com
- /boot separado. /etc/default/grub.d/60-mainuan-theme.cfg o ativa, mostra o
- menu por 3 segundos e procura outros sistemas (os-prober); essas opções
- só valem enquanto o tema estiver instalado.
+ /boot separado. /etc/default/grub.d/60-mainuan-theme.cfg o ativa e procura
+ outros sistemas (os-prober); o menu segue o padrão do Ubuntu: oculto com só
+ o Mainuan no disco (Esc ou Shift o abre) e por 10 segundos quando há outro
+ sistema. Essas opções só valem enquanto o tema estiver instalado.
 
 Package: mainuan-plasma-splash
 Architecture: all
