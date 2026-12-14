@@ -180,7 +180,6 @@ jobs:
         # System default global theme (Kubuntu's comes after /etc/xdg).
         grep -qx 'LookAndFeelPackage=org.mainuan.desktop' /etc/xdg/kdeglobals
         test "$(XDG_CONFIG_DIRS=/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings kreadconfig6 --file kdeglobals --group KDE --key LookAndFeelPackage)" = org.mainuan.desktop
-        test "$(XDG_CONFIG_DIRS=/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings kreadconfig6 --file baloofilerc --group General --key 'only basic indexing')" = true
         # Real files: the initramfs hook does not follow links out of the theme.
         if find /usr/share/plymouth/themes/mainuan -type l | grep .; then exit 1; fi
         update-alternatives --query text.plymouth | grep -qx 'Value: /usr/share/plymouth/themes/mainuan-text/mainuan-text.plymouth'

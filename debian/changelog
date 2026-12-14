@@ -1,3 +1,12 @@
+mainuan-desktop-defaults (2026.12.14) UNRELEASED; urgency=medium
+
+  * Baloo: sai o /etc/xdg/baloofilerc. O baloo6 do Ubuntu já vem com o
+    indexador desligado e o Kubuntu já indexa só nomes quando ele é ligado,
+    então o arquivo não mudava nada; quem tem a versão anterior perde a cópia.
+  * Recomenda o painel pelo nome novo, mainuan-painel-de-controle.
+
+ -- ruscher <rruscher@gmail.com>  Mon, 14 Dec 2026 02:00:00 -0300
+
 mainuan-desktop-defaults (2026.12.13) resolute; urgency=medium
 
   * GRUB: segue o padrão do Ubuntu (quick boot). Com só o Mainuan no disco,
