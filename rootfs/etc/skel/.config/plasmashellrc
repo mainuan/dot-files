@@ -14,6 +14,139 @@ panelLengthMode=1
 [PlasmaViews][Panel 31][Defaults]
 thickness=38
 
+[PlasmaViews][Panel 458]
+alignment=1
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 458][Defaults]
+thickness=40
+
+[PlasmaViews][Panel 461]
+alignment=1
+floating=1
+panelLengthMode=2
+
+[PlasmaViews][Panel 461][Defaults]
+maxLength=221
+minLength=217
+offset=67
+thickness=40
+
+[PlasmaViews][Panel 461][Horizontal1280]
+maxLength=221
+minLength=217
+offset=67
+
+[PlasmaViews][Panel 464]
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 464][Defaults]
+thickness=40
+
+[PlasmaViews][Panel 466]
+alignment=2
+floating=1
+panelLengthMode=2
+
+[PlasmaViews][Panel 466][Defaults]
+maxLength=273
+minLength=203
+offset=117
+thickness=40
+
+[PlasmaViews][Panel 466][Horizontal1280]
+maxLength=273
+minLength=203
+offset=117
+
+[PlasmaViews][Panel 484]
+alignment=2
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 484][Defaults]
+thickness=40
+
+[PlasmaViews][Panel 488]
+alignment=1
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 488][Defaults]
+thickness=40
+
+[PlasmaViews][Panel 493]
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 493][Defaults]
+thickness=40
+
+[PlasmaViews][Panel 495]
+alignment=2
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 495][Defaults]
+thickness=40
+
+[PlasmaViews][Panel 517]
+alignment=1
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 517][Defaults]
+thickness=40
+
+[PlasmaViews][Panel 520]
+alignment=1
+floating=1
+panelLengthMode=2
+
+[PlasmaViews][Panel 520][Defaults]
+maxLength=221
+minLength=217
+offset=67
+thickness=40
+
+[PlasmaViews][Panel 520][Horizontal1280]
+maxLength=221
+minLength=217
+offset=67
+
+[PlasmaViews][Panel 523]
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 523][Defaults]
+thickness=40
+
+[PlasmaViews][Panel 525]
+alignment=2
+floating=1
+panelLengthMode=2
+
+[PlasmaViews][Panel 525][Defaults]
+maxLength=273
+minLength=203
+offset=117
+thickness=40
+
+[PlasmaViews][Panel 525][Horizontal1280]
+maxLength=273
+minLength=203
+offset=117
+
+[PlasmaViews][Panel 543]
+alignment=2
+floating=1
+panelLengthMode=1
+
+[PlasmaViews][Panel 543][Defaults]
+thickness=40
+
 [PlasmaViews][Panel 55]
 alignment=1
 floating=1
